@@ -1,4 +1,4 @@
-### Hello World 🦁
+### Hello Friend 🦁
 
 My passion is exploring the latest communication technologies – and, even more, sharing my knowledge and learning from others. Originally from the [Black Forest](https://www.twitch.tv/blackforest_wildlife) in Germany, I started my software development career as a UI developer in Silicon Valley, where I discovered my love for web technologies, especially JavaScript and the entire Node.js ecosystem.
 
@@ -16,4 +16,4 @@ Recommended web resources for getting started:
 - 🐦 Get in contact with me on [X](https://twitter.com/IObert_)
 
 
-![https://github-readme-stats.vercel.app/api?username=IObert](https://github-readme-stats.vercel.app/api?username=IObert)
+[![IObert's GitHub stats](https://github-stats-extended.vercel.app/api?username=IObert)](https://github.com/stats-organization/github-stats-extended)
