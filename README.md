@@ -10,7 +10,17 @@ I build AI agents for voice and messaging, and teach developers how to do it. I'
 
 ## Latest writing
 
-- [Building a Multi-Channel AI Agent with Twilio Conversations and eve](https://www.twilio.com/en-us/blog/developers/building-agent-twilio-conversations-eve)
+<!-- writing:start -->
+- [Building a Multi-Channel AI Agent with Twilio Conversations and eve](https://www.twilio.com/en-us/blog/developers/building-agent-twilio-conversations-eve) · Twilio Blog, Oct 2026
+- [Rich Messages, Richer Experiences: Monetizing Chatbots on RCS and WhatsApp](https://www.twilio.com/en-us/blog/developers/monetizing-chatbots-rcs-whatsapp-stripe) · Twilio Blog, Feb 2026
+- [OpenAI Realtime API bietet günstigeres Mini-Modell für Echtzeitkommunikation](https://www.heise.de/hintergrund/OpenAI-Realtime-API-Was-sich-im-Jahr-seit-der-Beta-getan-hat-11162400.html) · heise, Feb 2026
+<!-- writing:end -->
+
+## Where I'm speaking next
+
+<!-- speaking:start -->
+- **Ein Array ist kein Gedächtnis** (German) at Mastering AI, Karlsruhe, Germany · April 28, 2027
+<!-- speaking:end -->
 
 ## About me
 
