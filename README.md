@@ -1,19 +1,21 @@
-### Hello Friend 🦁
+# Hello Friend 🦁
 
-My passion is exploring the latest communication technologies – and, even more, sharing my knowledge and learning from others. Originally from the [Black Forest](https://www.twitch.tv/blackforest_wildlife) in Germany, I started my software development career as a UI developer in Silicon Valley, where I discovered my love for web technologies, especially JavaScript and the entire Node.js ecosystem.
+I build AI agents for voice and messaging, and teach developers how to do it. I'm a Developer Evangelist at [Twilio](https://github.com/twilio), based in Munich.
 
-After countless creative (and sometimes [*frustrating*](https://giphy.com/gifs/frustrated-annoyed-programming-yYSSBtDgbbRzq)) battles with CSS, I relocated to Munich, where I now work as a Developer Evangelist at Twilio. In this role, I inspire and empower developers around the world to build cloud-native apps with outstanding customer engagement. I’ve also spent nearly a decade working on enterprise frontend development and even wrote a book on the topic.
+## Things I build and maintain
 
-Whether on stage, in workshops, or through hands-on prototypes, I love exchanging ideas with fellow developers and pushing the boundaries of what’s possible. When I’m not doing that, I dive into the world of Web 3.0 – always on the lookout for the next exciting technology.
+- **[Portrait Studio](https://github.com/twilio-samples/portrait-studio)**: send a photo via WhatsApp or SMS, pick a style, get an AI-generated portrait. `Next.js` `OpenAI` `Twilio`
+- **[Wheel of Twilio](https://github.com/twilio-samples/wheel-of-twilio)**: a booth game where attendees play via WhatsApp or SMS to win prizes. `Next.js` `TypeScript` `Twilio`
+- **[Twilio Mixologist](https://github.com/twilio-labs/twilio-mixologist)**: order coffee at events via WhatsApp or SMS and get notified when it's ready. `Next.js` `TypeScript` `Twilio`
 
-Recommended web resources for getting started:
-- 🏎 Get a [free Twilio account](https://www.twilio.com/try-twilio)
-- 📽️ Twilio services pitched in [90 seconds or less](https://www.youtube.com/playlist?list=PLoy9dZCYzBCxecq19w9SfJggSjlI0gCqB)
-- 👩‍💻🧑‍💻 Learn in a group setting in one of our [webinars]([https://www.twilio.com/events/category/webinars](https://developers.twilio.com/series/twilio-developers-hub/landing_page))
-- 📚 Check out the [documentation](https://www.twilio.com/docs) of all Twilio products
-- 😩 Something isn't working? Get support in the [Help Center](https://support.twilio.com/hc/en-us/categories/203263388-Programmable-Messaging)
-- 💬 Ask any question about the products [on StackOverflow](https://stackoverflow.com/questions/tagged/twilio)
-- 🐦 Get in contact with me on [X](https://twitter.com/IObert_)
+## Latest writing
 
+- [Building a Multi-Channel AI Agent with Twilio Conversations and eve](https://www.twilio.com/en-us/blog/developers/building-agent-twilio-conversations-eve)
 
-[![IObert's GitHub stats](https://github-stats-extended.vercel.app/api?username=IObert)](https://github.com/stats-organization/github-stats-extended)
+## About me
+
+Before Twilio, I spent ten years at SAP, got deep into enterprise frontend development and co-wrote [a book about it](https://iobert.me/writing). Originally from the Black Forest, I've survived countless battles with CSS.
+
+[Website](https://iobert.me) · [LinkedIn](https://www.linkedin.com/in/mariusobert/) · [X](https://x.com/IObert_)
+
+![IObert's GitHub stats](https://github-stats-extended.vercel.app/api?username=IObert)
